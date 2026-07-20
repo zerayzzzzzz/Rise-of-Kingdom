@@ -1,4 +1,4 @@
-# 王国崛起 Rise of Kingdoms
+# 王国崛起
 像素2D网格回合制策略游戏，独立开发，有ai协助，仅支持简体中文。
 
 ## 开源说明
@@ -19,7 +19,6 @@
 itch 游戏地址：https://zerayzen.itch.io/rise-of-kingdom
 
 ---
-# English
 # Rise of Kingdoms
 A pixel 2D grid turn-based strategy indie student game, fully developed by myself with minor AI assistance. The game only supports Simplified Chinese.
 
