@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="程序运行入口.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="变量.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="存档实现.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="单位功能接口方法实现.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="滑动栏功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="单位功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="玩家类功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="地图编辑器功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="地图处理器功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="聊天栏功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="设置功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="小地图功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="游戏选项设置器功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="游戏执行器功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="主页显示器功能函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="全局链接器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="函数接口.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="人机生成.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="单位功能接口.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="帧率显示器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="主页显示器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="纹理加载器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="小地图显示器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="总包含.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="玩家生成.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="游戏执行器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="侧边滑动栏.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="设置.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="声音播放器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="文件名获取器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="逻辑画布.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="游戏选项设置器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="地图编辑器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="文件存取器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="地图处理器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="文本编辑器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="聊天栏显示器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="全局锁管理器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Win文件选择框.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="变量结构链接器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="提示框触发器.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="王国崛起.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="C:\Users\zeray\Desktop\王国崛起资料集\王国崛起png2.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

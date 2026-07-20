@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{f3791721-c5a3-470d-8e14-c647fbb421ea}</ProjectGuid>
+    <RootNamespace>王国崛起</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>F:\SDL开发包\SDL2-devel-2.32.4-VC\SDL2-2.32.4\include;F:\SDL开发包\SDL2_image-2.8.8\include;F:\SDL开发包\SDL2_mixer-2.8.1\include;F:\SDL开发包\SDL2_net-2.2.0\include;F:\SDL开发包\SDL2_ttf-2.24.0\include;F:\SDL开发包\UniConv-2.1.1\include;$(IncludePath)</IncludePath>
+    <LibraryPath>F:\SDL开发包\SDL2-devel-2.32.4-VC\SDL2-2.32.4\lib\x64;F:\SDL开发包\SDL2_image-2.8.8\lib\x64;F:\SDL开发包\SDL2_mixer-2.8.1\lib\x64;F:\SDL开发包\SDL2_net-2.2.0\lib\x64;F:\SDL开发包\SDL2_ttf-2.24.0\lib\x64;F:\SDL开发包\UniConv-2.1.1\UniConv-build\lib\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>F:\SDL开发包\SDL2-devel-2.32.4-VC\SDL2-2.32.4\include;F:\SDL开发包\SDL2_image-2.8.8\include;F:\SDL开发包\SDL2_mixer-2.8.1\include;F:\SDL开发包\SDL2_ttf-2.24.0\include;F:\SDL开发包\UniConv-2.1.1\include;$(IncludePath)</IncludePath>
+    <LibraryPath>F:\SDL开发包\SDL2-devel-2.32.4-VC\SDL2-2.32.4\lib\x64;F:\SDL开发包\SDL2_image-2.8.8\lib\x64;F:\SDL开发包\SDL2_mixer-2.8.1\lib\x64;F:\SDL开发包\SDL2_ttf-2.24.0\lib\x64;F:\SDL开发包\UniConv-2.1.1\UniConv-build\lib\Release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Program Files (x86)\EasyX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\EasyX\lib\VC2022;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>winmm.lib;Msimg32.lib;SDL2.lib;SDL2main.lib;SDL2_image.lib;SDL2_mixer.lib;SDL2_net.lib;SDL2_ttf.lib;UniConv.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>winmm.lib;Msimg32.lib;SDL2main.lib;SDL2.lib;SDL2_image.lib;SDL2_mixer.lib;SDL2_ttf.lib;UniConv.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="主页显示器功能函数.cpp" />
+    <ClCompile Include="功能函数.cpp" />
+    <ClCompile Include="单位功能函数.cpp" />
+    <ClCompile Include="单位功能接口方法实现.cpp" />
+    <ClCompile Include="变量.cpp" />
+    <ClCompile Include="地图处理器功能函数.cpp" />
+    <ClCompile Include="地图编辑器功能函数.cpp" />
+    <ClCompile Include="存档实现.cpp" />
+    <ClCompile Include="小地图功能函数.cpp" />
+    <ClCompile Include="游戏执行器功能函数.cpp" />
+    <ClCompile Include="游戏选项设置器功能函数.cpp" />
+    <ClCompile Include="滑动栏功能函数.cpp" />
+    <ClCompile Include="玩家类功能函数.cpp" />
+    <ClCompile Include="程序运行入口.cpp" />
+    <ClCompile Include="聊天栏功能函数.cpp" />
+    <ClCompile Include="设置功能函数.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Win文件选择框.h" />
+    <ClInclude Include="主页显示器.h" />
+    <ClInclude Include="人机生成.h" />
+    <ClInclude Include="侧边滑动栏.h" />
+    <ClInclude Include="全局锁管理器.h" />
+    <ClInclude Include="函数接口.h" />
+    <ClInclude Include="单位功能接口.h" />
+    <ClInclude Include="变量结构链接器.h" />
+    <ClInclude Include="地图处理器.h" />
+    <ClInclude Include="地图编辑器.h" />
+    <ClInclude Include="声音播放器.h" />
+    <ClInclude Include="小地图显示器.h" />
+    <ClInclude Include="帧率显示器.h" />
+    <ClInclude Include="总包含.h" />
+    <ClInclude Include="提示框触发器.h" />
+    <ClInclude Include="文件名获取器.h" />
+    <ClInclude Include="文件存取器.h" />
+    <ClInclude Include="文本编辑器.h" />
+    <ClInclude Include="游戏执行器.h" />
+    <ClInclude Include="游戏选项设置器.h" />
+    <ClInclude Include="玩家生成.h" />
+    <ClInclude Include="纹理加载器.h" />
+    <ClInclude Include="全局链接器.h" />
+    <ClInclude Include="聊天栏显示器.h" />
+    <ClInclude Include="设置.h" />
+    <ClInclude Include="逻辑画布.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="王国崛起.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="C:\Users\zeray\Desktop\王国崛起资料集\王国崛起png2.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
