@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    Copy this file to Directory.Build.props (the copy is ignored by Git),
+    then change the path below to the directory that contains the
+    SDL2 and UniConv development packages.
+  -->
+  <PropertyGroup>
+    <SDLDevRoot>C:\dev\SDL开发包</SDLDevRoot>
+  </PropertyGroup>
+</Project>

@@ -1,38 +1,106 @@
 # 王国崛起
-像素2D网格回合制策略游戏，独立开发，有ai协助，仅支持简体中文。
+
+**Rise of Kingdom**
+
+一款由 **zeray** 个人独立开发的 2D 像素风、方格回合制策略游戏。游戏使用 C++17 与 SDL2 编写，当前版本为 **v1.0.0**，仅支持 **Windows x64** 和 **简体中文**。
+
+[English](README.en.md) · [下载游戏](#下载) · [游戏内容](#游戏内容) · [从源码构建](#从源码构建)
+
+## 下载
+
+完整可玩版本包含图片、音频、字体、关卡和存档数据，**不在本源码仓库中**，请从以下位置下载：
+
+| 来源 | 地址 |
+| --- | --- |
+| itch.io | https://zerayzen.itch.io/rise-of-kingdom |
+| GitHub Releases | https://github.com/zerayzzzzzz/Rise-of-Kingdom/releases |
+
+游戏截图和更完整的介绍可以查看 itch.io 页面。下载 ZIP 后解压，保持文件夹结构完整，双击 `王国崛起.exe` 即可开始游戏，无需安装。请不要只把 `.exe` 单独复制到别处，游戏需要同目录下的 `GameBGM`、`GamePhotoRes`、`MenuPhotoRes`、`GameSound`、`TTFs`、`gamefiles` 和 SDL2 DLL。
+
+> 本仓库只有源码和构建所需的 `assets/icon.ico`，不含运行游戏所需的图片、音频、字体和关卡数据。直接克隆仓库无法运行游戏。
+
+## 游戏内容
+
+- **11 个战役关卡**，从初临旷野到哨塔御敌，逐步引入生产、扩张、兵种与攻防。
+- **资源与人口系统**：食物、木材、石材、贝壳，以及平民、生产建筑和军事建筑之间的供需。
+- **9 种建筑**：主城、民房、农田、木匠坊、采石场、捕鱼坊、兵营、军械厂、哨塔。
+- **多种平民、战斗单位与攻城器械**，单位拥有移动、生产、驻守、攻击、训练等不同状态。
+- **多种玩法入口**：关卡、自制关卡、遭遇战、人机对战、读档、地图编辑器与通关记录。
+- **地图编辑器**：可以制作自己的地图，并在游戏内载入游玩。
+- **自动存档与读档**（不同模式的存档支持范围不同）、通关统计与记录。
+- 游戏内提供 7 页图文教程，覆盖操作、界面、资源、地形、建筑、单位与规则。
+
+## 操作
+
+游戏以鼠标操作为主，鼠标悬停和游戏内提示会说明当前可用操作。
+
+| 输入 | 作用 |
+| --- | --- |
+| 鼠标左键 | 选择单位/建筑、点击界面按钮、指定移动或行动目标 |
+| 鼠标右键拖动 | 平移地图视角 |
+| 鼠标滚轮 | 缩放地图 |
+| `W` `A` `S` `D` | 平移地图视角 |
+| `Tab` | 显示/隐藏区块信息与单位路径（受设置影响） |
+| `1` `2` `3` | 未选中单位时切换选取模式：仅单位 / 仅建筑 / 全部 |
+| `1`–`4` | 选中单位或建筑后，执行对应的快捷指令；不同单位指令不同 |
+| `Q` | 取消当前选择 |
+| `R` | 让空闲平民自动分配工作 |
+| `F1` | 打开/关闭游戏统计信息面板 |
+| `Esc` | 打开暂停菜单或返回 |
+| `Enter` | 在聊天输入框中发送消息 |
+
+更完整的说明可以在游戏内 **设置 → 教程** 中查看。
+
+## 从源码构建
+
+构建需要：
+
+- Windows 10/11 x64
+- Visual Studio 2022，安装“使用 C++ 的桌面开发”和 Windows 10/11 SDK（项目使用工具集 `v143`）
+- C++17
+- SDL2 2.32.4、SDL2_image 2.8.8、SDL2_mixer 2.8.1、SDL2_ttf 2.24.0
+- [UniConv 2.1.1](https://github.com/hesphoros/UniConv)
+
+在项目目录复制 `Directory.Build.props.example` 为 `Directory.Build.props`，把其中的 `SDLDevRoot` 改为你放置 SDL2/UniConv 开发包的目录，然后打开 `王国崛起.sln`，选择 `Release | x64` 构建即可。
+
+详细依赖目录、命令行构建、运行方式和常见报错见 **[docs/BUILD.md](docs/BUILD.md)**。
+
+## 项目结构
+
+| 路径 | 说明 |
+| --- | --- |
+| `王国崛起.sln`、`王国崛起.vcxproj` | Visual Studio 解决方案与工程文件 |
+| `*.cpp`、`*.h` | 游戏源码；沿用中文文件名与中文标识符 |
+| `资源文件` 相关：`王国崛起.rc`、`resource.h` | Windows 资源脚本与资源 ID |
+| `assets/icon.ico` | 应用程序图标 |
+| `docs/BUILD.md` | 构建与运行说明 |
+| `docs/ARCHITECTURE.md` | 代码模块、数据流与运行目录说明 |
+| `CHANGELOG.md` | 版本更新记录 |
+| `THIRD_PARTY.md` | 第三方依赖与资源授权说明 |
+
+更细的模块职责见 **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**。
 
 ## 开源说明
-本仓库仅开放C++程序源码，图片、音频、字体等美术音频资源不予公开。
-完整可运行游戏安装包前往 itch.io 下载。
 
-## 编译环境
-- 语言：C++
-- 编译工具：Visual Studio 2022
-- 依赖库：SDL2、SDL_image、SDL_ttf、SDL_mixer 
+- **源代码**采用 [MIT License](LICENSE)，版权归 zeray 所有。
+- **构建用图标** `assets/icon.ico` 仅用于生成可执行文件的图标，版权归 zeray 所有，不属于 MIT 授权范围，请不要单独复用。
+- **除上述构建用图标外，游戏运行资源不属于 MIT 许可范围，也不包含在本仓库中**：包括但不限于图片、音频、字体、关卡数据和存档数据。相关权利归各自作者或权利人所有。已经作为源码一部分公开的界面文本和注释仍随源代码适用 MIT。
+- 下载完整游戏不代表获得复制、修改、再分发或商用的授权；如需使用其中的素材，请先确认对应权利。
+- 欢迎使用源码学习、交流和提交问题反馈。完整可玩版本请通过 itch.io 或 GitHub Releases 获取。
 
-## 留言
-这是我独立完成的第一个项目，受技术与开发周期限制，游戏存在不少瑕疵。
-若游玩时遇到闪退、卡顿、逻辑问题，或是有玩法优化建议，可在itch评论区留言，也可发送反馈至我的邮箱。
-感谢每一位试玩并提出宝贵意见的玩家！
-感谢每一位愿意帮我改进代码的开发者！
+## 反馈与贡献
 
-itch 游戏地址：https://zerayzen.itch.io/rise-of-kingdom
+- 遇到 Bug、闪退、卡死或逻辑问题，欢迎在 **GitHub Issues** 提交，并附上系统版本、复现步骤、截图或存档（如果能复现）。
+- 也可以在 itch.io 页面留言。
+- 提交代码前请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+- 代码、美术与音频资源彼此独立，请不要在 Issue 或 Pull Request 中上传你没有权利公开的素材。
 
----
-# Rise of Kingdoms
-A pixel 2D grid turn-based strategy indie student game, fully developed by myself with minor AI assistance. The game only supports Simplified Chinese.
+## 开发说明
 
-## Open Source Statement
-This repository only contains C++ source code. All image, audio and font assets are not public.
-The full playable game package is available on itch.io.
+这是我独立完成的第一个完整游戏。受技术能力和开发周期限制，游戏还有不少瑕疵和不平衡之处，欢迎试玩、反馈和指正。
 
-## Build Environment
-- Language: C++
-- IDE: Visual Studio
-- Dependency: SDL2, SDL_image, SDL_ttf, SDL_mixer
+开发过程中有 AI 工具辅助。感谢每一位试玩、提出意见的玩家，也感谢所有愿意阅读源码、提交问题和改进建议的开发者。
 
-## Developer Note
-This is my first self-developed project. Due to limited technical ability and development time, the game may have bugs, unbalanced values and uncomfortable controls.
-If you encounter crashes, logic errors or have gameplay suggestions, you can leave comments on itch or send feedback to my email.
-Thanks to every player who tries this game and gives feedback.
-Thanks to every developer who reviews the source code and offers optimization suggestions.
+## 许可
+
+源码以 [MIT License](LICENSE) 发布。游戏资源、字体、音频、图片及其他非源码内容的授权情况见 [THIRD_PARTY.md](THIRD_PARTY.md)。

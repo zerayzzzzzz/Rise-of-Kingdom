@@ -1,0 +1,28 @@
+# Normalize text files when possible.
+* text=auto
+
+# Visual Studio project files
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.vcxproj.user text eol=crlf
+
+# The resource script is UTF-16LE and must remain byte-for-byte valid.
+*.rc binary
+
+# Binary assets (kept for the documentation icon and future contributors)
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.ttc binary
+*.dll binary
+*.exe binary
+*.lib binary
+*.pdb binary
+*.zip binary

@@ -153,7 +153,7 @@
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <Image Include="C:\Users\zeray\Desktop\王国崛起资料集\王国崛起png2.ico">
+    <Image Include="assets\icon.ico">
       <Filter>资源文件</Filter>
     </Image>
   </ItemGroup>
